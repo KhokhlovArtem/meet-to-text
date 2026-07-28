@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+whisper-env/
+
+# Логи
+*.log
+
+# macOS
+.DS_Store
+
+# Тестовые данные
+session-cache/
+
+# Переменные окружения
+.env
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
